@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0d0c">
+  <meta name="description" content="Портфолио начинающего разработчика и вайбкодера: сайты, Telegram-боты и веб-утилиты с помощью ИИ. Проекты и онлайн-калькулятор заказа.">
+  <title>vibe.portfolio — сайты, боты и веб-утилиты с помощью ИИ</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b0e0c'/%3E%3Cpath d='M22 22 12 32l10 10M42 22l10 10-10 10M36 16l-8 32' fill='none' stroke='%23c6ff4a' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-telegram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/>
+    </symbol>
+    <symbol id="icon-arrow-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 5v14m0 0-6-6m6 6 6-6"/>
+    </symbol>
+    <symbol id="icon-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M5 12h14m0 0-6-6m6 6-6 6"/>
+    </symbol>
+    <symbol id="icon-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M7 17 17 7M8 7h9v9"/>
+    </symbol>
+    <symbol id="icon-arrow-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 19V5m0 0-6 6m6-6 6 6"/>
+    </symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m5 12 4 4L19 6"/>
+    </symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M6 6l12 12M18 6 6 18"/>
+    </symbol>
+    <symbol id="icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="8" y="8" width="14" height="14" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>
+    </symbol>
+    <symbol id="icon-reset" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/>
+    </symbol>
+    <symbol id="icon-sparkles" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m12 3-1.9 5.1L5 10l5.1 1.9L12 17l1.9-5.1L19 10l-5.1-1.9L12 3Z"/><path d="m19 15-.8 2.2L16 18l2.2.8L19 21l.8-2.2L22 18l-2.2-.8L19 15Z"/>
+    </symbol>
+    <symbol id="icon-layout" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M8 9v11"/>
+    </symbol>
+    <symbol id="icon-tool" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="4" width="18" height="16" rx="3"/><path d="m7 9 3 3-3 3M13 15h4"/>
+    </symbol>
+    <symbol id="icon-bot" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 8V5"/><circle cx="12" cy="4" r="1"/><path d="M9 13h.01M15 13h.01M9 17h6"/>
+    </symbol>
+    <symbol id="icon-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="5" width="18" height="16" rx="3"/><path d="M16 3v4M8 3v4M3 11h18"/>
+    </symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a class="logo" href="#top" aria-label="vibe.portfolio — наверх">
+        <span class="logo__mark" aria-hidden="true">&lt;/&gt;</span>
+        <span class="logo__text">vibe<span class="logo__dot">.</span>portfolio</span>
+      </a>
+
+      <nav class="nav" id="primary-nav" aria-label="Основная навигация">
+        <a class="nav__link" href="#projects">Проекты</a>
+        <a class="nav__link" href="#calculator">Калькулятор</a>
+        <a class="nav__link" href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header__actions">
+        <!-- Ссылка на Telegram-профиль -->
+        <a class="btn btn--small btn--outline js-telegram" href="https://t.me/kolleektor" target="_blank" rel="noopener noreferrer" aria-label="Связаться в Telegram">
+          <svg class="icon" aria-hidden="true"><use href="#icon-telegram"></use></svg>
+          <span>Telegram</span>
+        </a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Открыть меню">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- Первый экран -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__glow hero__glow--lime" aria-hidden="true"></div>
+      <div class="hero__glow hero__glow--blue" aria-hidden="true"></div>
+
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="hero__eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            Начинающий разработчик · вайбкодер
+          </p>
+
+          <h1 class="hero__title" id="hero-title">
+            Создаю сайты, ботов и <span class="nowrap">веб-утилиты</span> <span class="text-accent">с помощью ИИ</span>
+          </h1>
+
+          <p class="hero__lead">
+            Превращаю идеи в работающие продукты: лендинги, Telegram-ботов и небольшие веб-инструменты. Пишу код сам, а ИИ использую как ускоритель — от прототипа до готового результата.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary btn--large js-telegram" href="https://t.me/kolleektor" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" aria-hidden="true"><use href="#icon-telegram"></use></svg>
+              <span>Связаться в Telegram</span>
+            </a>
+            <a class="btn btn--ghost btn--large" href="#calculator">
+              <span>Рассчитать заказ</span>
+              <svg class="icon" aria-hidden="true"><use href="#icon-arrow-down"></use></svg>
+            </a>
+          </div>
+
+          <ul class="hero__points" aria-label="Чем могу помочь">
+            <li>
+              <svg class="icon" aria-hidden="true"><use href="#icon-check"></use></svg>
+              <span>Лендинги и сайты-визитки</span>
+            </li>
+            <li>
+              <svg class="icon" aria-hidden="true"><use href="#icon-check"></use></svg>
+              <span>Telegram-боты с ИИ</span>
+            </li>
+            <li>
+              <svg class="icon" aria-hidden="true"><use href="#icon-check"></use></svg>
+              <span>Веб-утилиты и автоматизация</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero__visual">
+          <div class="terminal" role="img" aria-label="Окно терминала: сборка сайта и Telegram-бота с помощью ИИ. Готово: структура и вёрстка, в работе — логика и Telegram API. Запуск через 3–5 дней.">
+            <div class="terminal__bar" aria-hidden="true">
+              <span class="terminal__dots"><i></i><i></i><i></i></span>
+              <span class="terminal__title">vibe-build — zsh</span>
+              <span class="terminal__live">live</span>
+            </div>
+
+            <div class="terminal__body" aria-hidden="true">
+              <p class="terminal__path"><span>~</span>/projects/new-product</p>
+              <p class="terminal__cmd">
+                <span class="terminal__prompt">$</span>
+                <span>vibe build</span>
+                <span class="terminal__arg">"landing + bot"</span>
+                <span class="terminal__cursor"></span>
+              </p>
+
+              <div class="terminal__tasks">
+                <div class="terminal__task">
+                  <span class="terminal__num">01</span>
+                  <span class="terminal__name">Структура и прототип</span>
+                  <span class="terminal__state terminal__state--done">готово</span>
+                </div>
+                <div class="terminal__task">
+                  <span class="terminal__num">02</span>
+                  <span class="terminal__name">Вёрстка и адаптив</span>
+                  <span class="terminal__state terminal__state--done">готово</span>
+                </div>
+                <div class="terminal__task">
+                  <span class="terminal__num">03</span>
+                  <span class="terminal__name">Логика и Telegram API</span>
+                  <span class="terminal__state terminal__state--work">в работе</span>
+                </div>
+              </div>
+
+              <div class="terminal__progress" aria-hidden="true"><span></span></div>
+
+              <div class="terminal__result">
+                <div>
+                  <span>Следующий шаг</span>
+                  <strong>Запуск и проверка</strong>
+                </div>
+                <span class="terminal__eta">3–5 дней</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero__badge" aria-hidden="true">&lt;/&gt;</div>
+
+          <div class="hero__note">
+            <span class="hero__note-icon" aria-hidden="true">
+              <svg class="icon"><use href="#icon-sparkles"></use></svg>
+            </span>
+            <span>
+              <strong>ИИ — инструмент.</strong>
+              <small>Смысл и качество — на мне.</small>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Проекты -->
+    <section class="section projects" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title" id="projects-title">Мои проекты</h2>
+          </div>
+          <p class="section-head__text">
+            Три учебных концепта — от лендинга до ИИ-бота. В каждом разборе видно, какую задачу решал проект и где именно помогал ИИ.
+          </p>
+        </div>
+
+        <div class="projects__grid">
+
+          <article class="project-card" data-project-card="coffee">
+            <div class="project-card__cover project-card__cover--coffee" data-cover="coffee" aria-hidden="true">
+              <div class="mock-browser">
+                <div class="mock-browser__bar">
+                  <span></span><span></span><span></span>
+                  <i>par.coffee</i>
+                </div>
+                <div class="mock-browser__page">
+                  <div class="coffee-nav">
+                    <strong>пар</strong>
+                    <span>меню · о нас · заказ</span>
+                  </div>
+                  <div class="coffee-hero">
+                    <div class="coffee-copy">
+                      <span class="coffee-kicker">Кофейня на районе</span>
+                      <p class="coffee-title">Кофе, который хочется пить медленно.</p>
+                      <span class="coffee-btn">Смотреть меню</span>
+                    </div>
+                    <svg class="coffee-art" viewBox="0 0 120 120" aria-hidden="true">
+                      <circle cx="60" cy="60" r="52" fill="rgba(198,255,74,.1)"/>
+                      <circle cx="60" cy="60" r="41" fill="none" stroke="rgba(198,255,74,.34)" stroke-dasharray="4 6"/>
+                      <ellipse cx="58" cy="96" rx="34" ry="7" fill="rgba(0,0,0,.35)"/>
+                      <path d="M35 56h44v17c0 11-8 19-22 19s-22-8-22-19V56Z" fill="#f2ecd9"/>
+                      <path d="M79 60h6a11 11 0 0 1 0 22h-8" fill="none" stroke="#f2ecd9" stroke-width="6" stroke-linecap="round"/>
+                      <path d="M35 61h44v5c0 3-10 5-22 5s-22-2-22-5v-5Z" fill="#c6ff4a"/>
+                      <path d="M49 46c-4-6 4-8 0-15M62 46c-4-6 4-8 0-15" fill="none" stroke="#c6ff4a" stroke-width="3" stroke-linecap="round"/>
+                      <path d="m89 25 2.4 6.1L97.5 33.5l-6.1 2.4L89 42l-2.4-6.1L80.5 33.5l6.1-2.4L89 25Z" fill="#c6ff4a"/>
+                    </svg>
+                  </div>
+                  <div class="coffee-menu">
+                    <span>Эспрессо <b>180 ₽</b></span>
+                    <span>Фильтр <b>220 ₽</b></span>
+                    <span>Раф <b>260 ₽</b></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span class="badge-demo">Концепт / Пет-проект</span>
+                <span class="project-card__kicker">01 / Лендинг</span>
+              </div>
+              <h3 class="project-card__title">Лендинг «Пар»</h3>
+              <p class="project-card__desc">
+                Сайт для небольшой кофейни: атмосфера, меню и заявка на самовывоз, которую удобно оставить с телефона.
+              </p>
+              <ul class="tags" aria-label="Технологии проекта">
+                <li>HTML/CSS/JS</li>
+              </ul>
+              <div class="project-card__footer">
+                <button class="btn btn--more" type="button" data-project="coffee" aria-haspopup="dialog">
+                  <span>Подробнее</span>
+                  <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-project-card="cleaner">
+            <div class="project-card__cover project-card__cover--cleaner" data-cover="cleaner" aria-hidden="true">
+              <div class="cleaner-app">
+                <div class="cleaner-app__bar">
+                  <span class="cleaner-app__dot"></span>
+                  <span>price_cleaner.py</span>
+                  <span class="cleaner-app__status">готово</span>
+                </div>
+                <div class="cleaner-app__body">
+                  <div class="sheet sheet--raw">
+                    <div class="sheet__label"><span>Было</span><i>хаос</i></div>
+                    <div class="sheet__row"><span>КРУЖКА</span><b>450 руб</b></div>
+                    <div class="sheet__row"><span>кружка </span><b>450.00</b></div>
+                    <div class="sheet__row"><span>Термос</span><b>1 290 ₽</b></div>
+                    <div class="sheet__row sheet__row--bad"><span>Термос</span><b>1290</b></div>
+                  </div>
+                  <div class="cleaner-arrow">
+                    <svg class="icon" aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
+                  </div>
+                  <div class="sheet sheet--clean">
+                    <div class="sheet__label"><span>Стало</span><i>чисто</i></div>
+                    <div class="sheet__row"><span>Кружка</span><b>450 ₽</b></div>
+                    <div class="sheet__row"><span>Термос</span><b>1 290 ₽</b></div>
+                    <div class="sheet__row"><span>Сироп</span><b>320 ₽</b></div>
+                    <div class="sheet__row sheet__row--add"><span>без дублей</span><b>✓</b></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span class="badge-demo">Концепт / Пет-проект</span>
+                <span class="project-card__kicker">02 / Веб-утилита</span>
+              </div>
+              <h3 class="project-card__title">Утилита «Прайс-клинер»</h3>
+              <p class="project-card__desc">
+                Приводит товарные прайсы из Excel к единому виду: чистит цены, находит дубли и отдаёт готовую таблицу.
+              </p>
+              <ul class="tags" aria-label="Технологии проекта">
+                <li>Python</li>
+                <li>HTML/CSS/JS</li>
+              </ul>
+              <div class="project-card__footer">
+                <button class="btn btn--more" type="button" data-project="cleaner" aria-haspopup="dialog">
+                  <span>Подробнее</span>
+                  <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-project-card="bot">
+            <div class="project-card__cover project-card__cover--bot" data-cover="bot" aria-hidden="true">
+              <div class="bot-orb bot-orb--one"></div>
+              <div class="bot-orb bot-orb--two"></div>
+              <div class="chat-mock">
+                <div class="chat-mock__head">
+                  <span class="chat-mock__avatar">
+                    <svg class="icon" aria-hidden="true"><use href="#icon-sparkles"></use></svg>
+                  </span>
+                  <span class="chat-mock__who">
+                    <strong>Конспект</strong>
+                    <small>бот · онлайн</small>
+                  </span>
+                  <span class="chat-mock__more">•••</span>
+                </div>
+                <div class="chat-mock__body">
+                  <div class="bubble bubble--user">
+                    О чём эта статья?
+                    <span class="bubble__file">article.pdf</span>
+                  </div>
+                  <div class="bubble bubble--bot">
+                    <span class="bubble__tag">3 главных тезиса</span>
+                    <span class="bubble__line"></span>
+                    <span class="bubble__line bubble__line--short"></span>
+                    <span class="bubble__line"></span>
+                  </div>
+                  <div class="bubble bubble--user bubble--tiny">Коротко, пожалуйста</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span class="badge-demo">Концепт / Пет-проект</span>
+                <span class="project-card__kicker">03 / Telegram-бот</span>
+              </div>
+              <h3 class="project-card__title">Бот «Конспект»</h3>
+              <p class="project-card__desc">
+                Принимает текст или файл в Telegram и возвращает короткую выжимку из главных тезисов — без лишних экранов.
+              </p>
+              <ul class="tags" aria-label="Технологии проекта">
+                <li>Python</li>
+                <li>AI</li>
+                <li>Telegram API</li>
+              </ul>
+              <div class="project-card__footer">
+                <button class="btn btn--more" type="button" data-project="bot" aria-haspopup="dialog">
+                  <span>Подробнее</span>
+                  <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Калькулятор -->
+    <section class="section calculator-section" id="calculator" aria-labelledby="calculator-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title" id="calculator-title">Калькулятор заказа</h2>
+          </div>
+          <p class="section-head__text">
+            Отметьте, что нужно, — стоимость и срок пересчитаются сразу. Это ориентир для первого разговора, а не публичная оферта.
+          </p>
+        </div>
+
+        <form class="calc" id="calc-form">
+          <div class="calc__controls">
+
+            <fieldset class="calc__group">
+              <legend class="calc__legend"><span class="calc__step">01</span> Тип проекта</legend>
+              <div class="choice-grid">
+                <label class="choice">
+                  <input type="radio" name="project-type" value="landing" checked>
+                  <span class="choice__body">
+                    <span class="choice__top">
+                      <span class="choice__icon"><svg class="icon" aria-hidden="true"><use href="#icon-layout"></use></svg></span>
+                      <span class="choice__radio" aria-hidden="true"></span>
+                    </span>
+                    <span class="choice__title">Лендинг</span>
+                    <span class="choice__desc">Одностраничный сайт для услуги или продукта</span>
+                    <span class="choice__meta"><span>от 2 500 ₽</span><span>≈ 4 дня</span></span>
+                  </span>
+                </label>
+
+                <label class="choice">
+                  <input type="radio" name="project-type" value="utility">
+                  <span class="choice__body">
+                    <span class="choice__top">
+                      <span class="choice__icon"><svg class="icon" aria-hidden="true"><use href="#icon-tool"></use></svg></span>
+                      <span class="choice__radio" aria-hidden="true"></span>
+                    </span>
+                    <span class="choice__title">Веб-утилита</span>
+                    <span class="choice__desc">Небольшой инструмент для расчётов или обработки файлов</span>
+                    <span class="choice__meta"><span>от 3 500 ₽</span><span>≈ 6 дней</span></span>
+                  </span>
+                </label>
+
+                <label class="choice">
+                  <input type="radio" name="project-type" value="bot">
+                  <span class="choice__body">
+                    <span class="choice__top">
+                      <span class="choice__icon"><svg class="icon" aria-hidden="true"><use href="#icon-bot"></use></svg></span>
+                      <span class="choice__radio" aria-hidden="true"></span>
+                    </span>
+                    <span class="choice__title">Telegram-бот</span>
+                    <span class="choice__desc">Бот с меню, сценарием и нужными интеграциями</span>
+                    <span class="choice__meta"><span>от 3 000 ₽</span><span>≈ 5 дней</span></span>
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="calc__group">
+              <legend class="calc__legend"><span class="calc__step">02</span> Срочность</legend>
+              <div class="urgency-grid">
+                <label class="urgency">
+                  <input type="radio" name="urgency" value="standard" checked>
+                  <span class="urgency__body">
+                    <strong>Обычная</strong>
+                    <small>Комфортный темп</small>
+                    <em>×1</em>
+                  </span>
+                </label>
+                <label class="urgency">
+                  <input type="radio" name="urgency" value="fast">
+                  <span class="urgency__body">
+                    <strong>Поскорее</strong>
+                    <small>Срок −25%</small>
+                    <em>×1,15</em>
+                  </span>
+                </label>
+                <label class="urgency">
+                  <input type="radio" name="urgency" value="urgent">
+                  <span class="urgency__body">
+                    <strong>Срочно</strong>
+                    <small>Срок −50%</small>
+                    <em>×1,35</em>
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="calc__group">
+              <legend class="calc__legend"><span class="calc__step">03</span> Дополнительные опции</legend>
+              <div class="extra-grid">
+                <label class="extra">
+                  <input type="checkbox" name="extra" value="design" data-price="800" data-days="1">
+                  <span class="extra__body">
+                    <span class="extra__check" aria-hidden="true"></span>
+                    <span class="extra__text">
+                      <strong>Дизайн под ключ</strong>
+                      <small>Концепт, сетка и графика · +1 день</small>
+                    </span>
+                    <span class="extra__price">+800 ₽</span>
+                  </span>
+                </label>
+
+                <label class="extra">
+                  <input type="checkbox" name="extra" value="ai" data-price="1200" data-days="2">
+                  <span class="extra__body">
+                    <span class="extra__check" aria-hidden="true"></span>
+                    <span class="extra__text">
+                      <strong>ИИ-функции</strong>
+                      <small>Чат, генерация или анализ · +2 дня</small>
+                    </span>
+                    <span class="extra__price">+1 200 ₽</span>
+                  </span>
+                </label>
+
+                <label class="extra">
+                  <input type="checkbox" name="extra" value="integration" data-price="1000" data-days="1">
+                  <span class="extra__body">
+                    <span class="extra__check" aria-hidden="true"></span>
+                    <span class="extra__text">
+                      <strong>Интеграции</strong>
+                      <small>CRM, таблицы или вебхук · +1 день</small>
+                    </span>
+                    <span class="extra__price">+1 000 ₽</span>
+                  </span>
+                </label>
+
+                <label class="extra">
+                  <input type="checkbox" name="extra" value="content" data-price="600" data-days="1">
+                  <span class="extra__body">
+                    <span class="extra__check" aria-hidden="true"></span>
+                    <span class="extra__text">
+                      <strong>Тексты и контент</strong>
+                      <small>Структура и тексты страниц · +1 день</small>
+                    </span>
+                    <span class="extra__price">+600 ₽</span>
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+
+          </div>
+
+          <aside class="estimate" aria-labelledby="estimate-title">
+            <div class="estimate__head">
+              <h3 id="estimate-title">Ваша смета</h3>
+              <span class="estimate__live"><i aria-hidden="true"></i> пересчёт сразу</span>
+            </div>
+
+            <div class="estimate__total">
+              <div>
+                <span class="estimate__label">Примерная стоимость</span>
+                <strong class="estimate__price" id="estimate-price">2 500 ₽</strong>
+              </div>
+              <div class="estimate__term">
+                <span class="estimate__label">Срок</span>
+                <strong class="estimate__days" id="estimate-days">4 дня</strong>
+              </div>
+            </div>
+
+            <ul class="estimate__chips" id="estimate-chips" aria-label="Параметры заказа"></ul>
+
+            <div class="estimate__breakdown">
+              <h4>Из чего складывается</h4>
+              <ul class="breakdown" id="estimate-breakdown"></ul>
+              <div class="breakdown__total">
+                <span>Итого</span>
+                <strong id="estimate-total">2 500 ₽</strong>
+              </div>
+            </div>
+
+            <div class="estimate__included">
+              <h4>Что уже входит</h4>
+              <ul class="check-list" id="estimate-included"></ul>
+            </div>
+
+            <p class="estimate__note">
+              Цифры ориентировочные: итог зависит от деталей задачи. После короткого обсуждения зафиксирую точную смету и сроки.
+            </p>
+
+            <div class="estimate__actions">
+              <button class="btn btn--primary" id="copy-estimate" type="button">
+                <svg class="icon" aria-hidden="true"><use href="#icon-copy"></use></svg>
+                <span id="copy-label">Скопировать смету</span>
+              </button>
+              <button class="btn btn--ghost" type="reset">
+                <svg class="icon" aria-hidden="true"><use href="#icon-reset"></use></svg>
+                <span>Сбросить</span>
+              </button>
+            </div>
+
+            <p class="sr-only" id="estimate-live" role="status" aria-live="polite"></p>
+          </aside>
+        </form>
+      </div>
+    </section>
+
+    <!-- Контакты -->
+    <section class="section contact" id="contacts" aria-labelledby="contacts-title">
+      <div class="container">
+        <div class="contact__panel">
+          <div class="contact__grid" aria-hidden="true"></div>
+          <div class="contact__glow" aria-hidden="true"></div>
+
+          <div class="contact__copy">
+            <p class="contact__cmd"><span>$</span> start new project</p>
+            <h2 class="contact__title" id="contacts-title">Есть идея? Давайте превратим её в рабочий продукт.</h2>
+            <p class="contact__text">
+              Напишите пару слов о задаче — предложу структуру, сроки и честную оценку. Без брифа на 40 пунктов и обязательств.
+            </p>
+          </div>
+
+          <a class="btn btn--primary btn--large js-telegram" href="https://t.me/kolleektor" target="_blank" rel="noopener noreferrer">
+            <svg class="icon" aria-hidden="true"><use href="#icon-telegram"></use></svg>
+            <span>Связаться в Telegram</span>
+            <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a class="logo" href="#top" aria-label="vibe.portfolio — наверх">
+        <span class="logo__mark" aria-hidden="true">&lt;/&gt;</span>
+        <span class="logo__text">vibe<span class="logo__dot">.</span>portfolio</span>
+      </a>
+      <p class="footer__note">© 2026 vibe.portfolio · Собрано вручную на HTML, CSS и JavaScript</p>
+      <a class="footer__up" href="#top">
+        <span>Наверх</span>
+        <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up"></use></svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Модальное окно проекта -->
+  <dialog class="modal" id="project-modal" aria-labelledby="modal-title">
+    <div class="modal__shell">
+      <button class="modal__close" id="modal-close" type="button" aria-label="Закрыть окно проекта">
+        <svg class="icon" aria-hidden="true"><use href="#icon-close"></use></svg>
+      </button>
+
+      <div class="modal__scroll" id="modal-scroll">
+        <div class="modal__cover" id="modal-cover"></div>
+
+        <div class="modal__content">
+          <div class="modal__meta">
+            <p class="modal__kicker" id="modal-kicker"></p>
+            <span class="badge-demo">Концепт / Пет-проект</span>
+          </div>
+          <h3 class="modal__title" id="modal-title"></h3>
+          <p class="modal__summary" id="modal-summary"></p>
+
+          <ul class="tags modal__tags" id="modal-tags" aria-label="Технологии проекта"></ul>
+
+          <div class="modal__facts" id="modal-facts"></div>
+
+          <div class="modal__sections">
+            <section class="modal__block modal__block--task">
+              <h4>Задача</h4>
+              <p id="modal-task"></p>
+            </section>
+
+            <section class="modal__block modal__block--steps">
+              <h4>Что сделано</h4>
+              <ul class="modal__steps" id="modal-steps"></ul>
+            </section>
+
+            <section class="modal__block modal__block--ai">
+              <h4>Где помог ИИ</h4>
+              <p id="modal-ai"></p>
+            </section>
+
+            <section class="modal__block modal__block--stack">
+              <h4>Стек</h4>
+              <p id="modal-stack"></p>
+            </section>
+          </div>
+
+          <div class="modal__footer">
+            <p class="modal__note">
+              Учебный концепт для портфолио. Описание показывает подход к работе, а не выполненный коммерческий заказ.
+            </p>
+            <button class="btn btn--primary" id="modal-calc" type="button">
+              <span>Рассчитать похожий</span>
+              <svg class="icon" aria-hidden="true"><use href="#icon-arrow-down"></use></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
